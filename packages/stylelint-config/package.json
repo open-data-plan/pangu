@@ -30,7 +30,7 @@
     "postcss-html": "^2.0.1",
     "postcss-js": "^5.1.1",
     "postcss-jsx": "^0.36.4",
-    "postcss-less": "^7.1.1",
+    "postcss-less": "^8.1.0",
     "postcss-markdown": "^2.0.0",
     "postcss-scss": "^4.0.4",
     "postcss-syntax": "^0.36.2",
