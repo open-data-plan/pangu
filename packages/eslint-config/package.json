@@ -41,7 +41,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-unicorn": "^80.0.0",
     "eslint-plugin-vue": "^10.13.0",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "typescript": "^7.0.2",
     "vue-eslint-parser": "^10.4.2"
   }
