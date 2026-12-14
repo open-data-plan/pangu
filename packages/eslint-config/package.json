@@ -43,6 +43,6 @@
     "eslint-plugin-vue": "^10.13.0",
     "prettier": "^3.10.2",
     "typescript": "^7.0.2",
-    "vue-eslint-parser": "^10.4.2"
+    "vue-eslint-parser": "^10.5.1"
   }
 }
